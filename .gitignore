@@ -1,6 +1,0 @@
-node_modules/
-.next/
-out/
-functions/dist/
-functions/firebase-debug.log
-public/atom.xml
